@@ -1,163 +1,204 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shanza Fatima Naqvi — Applied AI Engineer (in progress)</title>
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Shanza Fatima Naqvi — Aspiring Applied AI Engineer.">
+  <title>Shanza Fatima Naqvi — Aspiring Applied AI Engineer</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
 
-  :root {
-    --ink: #1a1d1a;
-    --paper: #eef0ea;
-    --line: #c7ccc0;
-    --accent: #3d5a3d;
-    --muted: #6b6f65;
-  }
-
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-
-  body {
-    background: var(--paper);
-    color: var(--ink);
-    font-family: 'Space Grotesk', system-ui, sans-serif;
-    line-height: 1.5;
-    min-height: 100vh;
-  }
-
-  .wrap {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 5rem 1.5rem 4rem;
-  }
-
-  .status {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 0.75rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    border: 1px solid var(--accent);
-    display: inline-block;
-    padding: 0.3rem 0.6rem;
-    margin-bottom: 2rem;
-  }
-
-  h1 {
-    font-size: clamp(2rem, 5vw, 3rem);
-    font-weight: 700;
-    letter-spacing: -0.01em;
-    margin-bottom: 0.75rem;
-  }
-
-  .tagline {
-    font-size: 1.15rem;
-    color: var(--muted);
-    max-width: 46ch;
-    margin-bottom: 2.5rem;
-  }
-
-  .pitch {
-    font-size: 1rem;
-    max-width: 58ch;
-    margin-bottom: 3rem;
-    border-left: 2px solid var(--line);
-    padding-left: 1.25rem;
-  }
-
-  nav {
-    display: flex;
-    gap: 1.5rem;
-    flex-wrap: wrap;
-    margin-bottom: 4rem;
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 0.9rem;
-  }
-
-  nav a {
-    color: var(--ink);
-    text-decoration: none;
-    border-bottom: 1px solid var(--ink);
-    padding-bottom: 2px;
-    transition: opacity 0.15s ease;
-  }
-
-  nav a:hover { opacity: 0.6; }
-
-  nav span {
-    color: var(--muted);
-    border-bottom: 1px dashed var(--line);
-    padding-bottom: 2px;
-  }
-
-  section h2 {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 0.8rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin-bottom: 1rem;
-  }
-
-  .log {
-    border-top: 1px solid var(--line);
-    padding-top: 2rem;
-  }
-
-  .empty {
-    font-size: 0.95rem;
-    color: var(--muted);
-    padding: 1.5rem;
-    border: 1px dashed var(--line);
-  }
-
-  footer {
-    margin-top: 4rem;
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 0.75rem;
-    color: var(--muted);
-  }
-
-  @media (prefers-reduced-motion: no-preference) {
-    .wrap { animation: rise 0.5s ease; }
-    @keyframes rise {
-      from { opacity: 0; transform: translateY(8px); }
-      to { opacity: 1; transform: translateY(0); }
+    :root {
+      --ink: #1a1d1a;
+      --paper: #eef0ea;
+      --line: #c7ccc0;
+      --accent: #3d5a3d;
+      --muted: #6b6f65;
     }
-  }
-</style>
+
+    * { 
+      box-sizing: border-box; 
+      margin: 0; 
+      padding: 0; 
+    }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Space Grotesk', system-ui, sans-serif;
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: clamp(2rem, 5vw, 5rem) 1.5rem 4rem;
+    }
+
+    .status {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      display: inline-block;
+      padding: 0.3rem 0.6rem;
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 0.75rem;
+    }
+
+    .tagline {
+      font-size: 1.15rem;
+      color: var(--muted);
+      max-width: 46ch;
+      margin-bottom: 2.5rem;
+    }
+
+    nav {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 3rem;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.9rem;
+    }
+
+    nav a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--ink);
+      padding-bottom: 2px;
+      transition: opacity 0.15s ease;
+    }
+
+    nav a:hover { opacity: 0.6; }
+
+    .pitch {
+      font-size: 1rem;
+      max-width: 58ch;
+      margin-bottom: 2.5rem;
+      border-left: 2px solid var(--line);
+      padding-left: 1.25rem;
+    }
+
+    .pitch p { margin-bottom: 1rem; }
+    .pitch p:last-child { margin-bottom: 0; }
+
+    .field b {
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 500;
+    }
+
+    section { margin-bottom: 3rem; }
+
+    section h2 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    .connect-list {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.9rem;
+      list-style: none;
+    }
+
+    .connect-list li { margin-bottom: 0.5rem; }
+
+    .connect-list a {
+      color: var(--ink);
+      border-bottom: 1px solid var(--ink);
+      text-decoration: none;
+      padding-bottom: 1px;
+    }
+
+    .connect-list a:hover { opacity: 0.6; }
+
+    .log {
+      border-top: 1px solid var(--line);
+      padding-top: 2rem;
+    }
+
+    .empty {
+      font-size: 0.95rem;
+      color: var(--muted);
+      padding: 1.5rem;
+      border: 1px dashed var(--line);
+    }
+
+    footer {
+      margin-top: 1rem;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .wrap { animation: rise 0.5s ease; }
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    }
+  </style>
 </head>
 <body>
-  <div class="wrap">
+  <main class="wrap">
     <div class="status">Week 0 — build in progress</div>
 
     <h1>Shanza Fatima Naqvi</h1>
     <p class="tagline">Stepping into the field of Applied AI!</p>
 
-    <p class="pitch">
-      Information Systems student at UDST with a background in QA testing, database systems, and software fundamentals.
-      I am now expanding into machine learning and applied AI,
-      starting with self-learning classical ML fundamentals (pandas, scikit-learn, model evaluation) before
-      moving into LLM integration, retrieval-augmented generation, and agentic tool-use. All of this while
-      continuing to pursue my bachelor's! I'll be writing and documenting every build, failure, and trade-off publicly as I go, rather than after
-      the fact.
-    </p>
-
-
-    <nav>
-      <a href="https://www.linkedin.com/in/shanzanaqvi9361" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/shanzanaqvi9361" target="_blank" rel="noopener">GitHub</a>
-       
-      <a href="https://medium.com/@shanzanaqvi9361" target="_blank" rel="noopener">Medium-Articles coming soon!</a>
-       
+    <nav aria-label="Primary Navigation">
+      <a href="https://github.com/shanzanaqvi9361" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://medium.com/@shanzanaqvi9361" target="_blank" rel="noopener noreferrer">Medium</a>
+      <a href="https://www.linkedin.com/in/shanzanaqvi9361" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     </nav>
 
+    <section class="pitch">
+      <p>Hi there! I am Shanza Naqvi, an Aspiring Applied AI Engineer, currently doing my bachelor's in Information Systems.</p>
+
+      <p class="field"><b>What I'm doing:</b> I'm on a focused sprint from classical ML to LLM/agentic engineering while continuing to pursue my bachelor's.</p>
+
+      <p class="field"><b>Current Tech Stack:</b> Python, SQL, MongoDB, HTML/CSS/JS</p>
+
+      <p class="field"><b>Currently Learning:</b> Pandas, scikit-learn, FastAPI (Phase 1: ML Foundations Sprint)</p>
+
+      <p class="field"><b>Fun fact:</b> My university journey began with a bachelor's focused in Finance, before transferring to IT when I discovered my passion for this field. I started off with hands-on experience in QA testing and Marketing ops, not engineering, so everything here is real, working code, not just a portfolio of tutorials.</p>
+    </section>
+
+    <section>
+      <h2>✍️ Writing</h2>
+      <p>I'll be writing about my journey and what actually broke and what I learned fixing it, no polished-after-the-fact tutorials. Follow along on <a href="https://medium.com/@shanzanaqvi9361" target="_blank" rel="noopener noreferrer">Medium</a>.</p>
+    </section>
+
+    <section>
+      <h2>Connect</h2>
+      <ul class="connect-list">
+        <li><b>GitHub:</b> <a href="https://github.com/shanzanaqvi9361" target="_blank" rel="noopener noreferrer">github.com/shanzanaqvi9361</a></li>
+        <li><b>Medium:</b> <a href="https://medium.com/@shanzanaqvi9361" target="_blank" rel="noopener noreferrer">medium.com/@shanzanaqvi9361</a></li>
+        <li><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/shanzanaqvi9361" target="_blank" rel="noopener noreferrer">linkedin.com/in/shanzanaqvi9361</a></li>
+        
+      </ul>
+    </section>
+
     <section class="log">
-      <h2>Projects</h2>
-      <div class="empty">First project write-up lands after Week 1 — check back soon.</div>
+      <h2>Featured Projects</h2>
+      <div class="empty">(coming soon)</div>
     </section>
 
     <footer>Last updated: August 5, 2026 manually, by an actual person.</footer>
-  </div>
+  </main>
 </body>
 </html>
